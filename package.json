@@ -1,0 +1,14 @@
+
+{
+  "name": "travelmate-ai-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "frontend": "npm --prefix travelmate-ai run dev",
+    "backend": "cd travelmate-ai/server && .venv\\Scripts\\python.exe -m uvicorn app.main:app --reload --port 8000",
+    "dev": "concurrently -k \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
